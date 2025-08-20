@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+[x-cloak] {
+    display: none;
+}
+
+/* Ensure disabled buttons are visible over light backgrounds */
+button[disabled] {
+    @apply bg-gray-300 text-gray-800 border border-gray-300 opacity-100 cursor-not-allowed shadow-none;
+}
